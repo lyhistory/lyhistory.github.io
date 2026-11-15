@@ -167,6 +167,12 @@ Model Context Protocol vs Function Calling:
 
 ## coding
 
++ deepseek harness
+  - DSH Market
+  - better siderbar
+  - dsh context
+  - billion-context
+  - memsearch
 + codex
   - [CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)
   - [cc-switch](https://github.com/farion1231/cc-switch)
