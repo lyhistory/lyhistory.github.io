@@ -105,10 +105,6 @@ but mouse has pointed face and eat almost everything
 turtles live in the sea 
 totorsise live on land
 
-what can you do in the park?
-we can look for the folowers.
-we can have picnic.
-look, the sandwiches are triangles, the cookies are circle, the eggs are oval, the bread slices are rectangle
 
 
 what can we see in the jungle?

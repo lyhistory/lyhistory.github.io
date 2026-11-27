@@ -22,6 +22,9 @@ footer: MIT Licensed | Copyright © 2018-LIU YUE
 [Hyperagent is Playwright supercharged with AI. No more brittle scripts, just powerful natural language commands. Just looking for scalable headless browsers or scraping infra? Go to Hyperbrowser to get started for free!](https://github.com/hyperbrowserai/HyperAgent)
 
 ## 手机自动化
+
+[An on-device AI agent for Android that operates apps and the web to get things done for you.](https://github.com/wangzan101/Mika)
+
 [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM)
 
 ## 特定任务

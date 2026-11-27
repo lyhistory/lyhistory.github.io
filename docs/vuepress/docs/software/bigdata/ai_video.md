@@ -1,4 +1,16 @@
 
+## 打磨中
+[目前最好的 story-flicks 成功。需要LLM和图片生成的api，可以蹭免费的阿里百炼llm-qwen3-max和硅基流动的Kwai-Kolors/Kolors](https://github.com/alecm20/story-flicks) ，[二次开发](https://github.com/lyhistory/tools_aigc_kid-video-generator.git)
+
+open design
+modern-web-guidance
+
+[Animation engine for explanatory math videos](https://github.com/3b1b/manim)
+
+[Make videos programmatically with React](https://github.com/remotion-dev/remotion)
+
+[openmotion](https://github.com/nexu-io/openmotion)
+
 ## 视频生成
 
 [待看 Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook & Instagram on autopilot — from idea → script → video → scheduled posts.](https://github.com/cporter202/automate-faceless-content)
@@ -7,7 +19,6 @@
 
 [强依赖 Sora 或豆包视频服务接口地址](https://github.com/HBAI-Ltd/Toonflow-app)
 
-[目前最好的 story-flicks 成功。需要LLM和图片生成的api，可以蹭免费的阿里百炼llm-qwen3-max和硅基流动的Kwai-Kolors/Kolors](https://github.com/alecm20/story-flicks) 已经二次开发
 
 [成功，完全免费，short-video-maker，完全免费](https://github.com/gyoridavid/short-video-maker),[另一个版本](https://github.com/DJCallyman/short-video-maker)
 
@@ -30,6 +41,7 @@ Stable Video Diffusion (by Stability AI)
 [字字动画 - 完全免费的AIGC视频生成软件，主要用于AI短剧，AI电影，小说推文](https://github.com/TypeTale/TypeTale)
 
 ### code to video
+
 
 [remotion 3人以下公司免费](https://www.remotion.dev/)
 
