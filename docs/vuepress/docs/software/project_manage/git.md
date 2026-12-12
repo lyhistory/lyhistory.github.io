@@ -286,6 +286,7 @@ Then git log –S ‘search text’
 
 //Show what revision and author last modified each line of a file
 git blame
+git blame -L 10,20 path/to/file.py //这会把文件第 10 到 20 行每一行的作者、提交哈希和时间戳列出来。
 
 git show commit-hash
 git show REVISION:/path/to/file

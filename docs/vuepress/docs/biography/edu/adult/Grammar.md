@@ -96,6 +96,21 @@ Your computer ‌is being repaired‌.
 （你的电脑正在维修）→ ‌维修过程未结束‌ 
 
 Being done‌ 单独出现时可能是动名词（如 Being criticized is painful）或分词（如 The project being discussed），‌不可独立作谓语‌。‌谓语必须完整‌：is being done 是唯一正确的进行时被动谓语形式（不可省略 is）
+
+### presetn perfect
+
+特殊： have you got dark hair, no  i haven't 
+在英语（尤其是英式英语）中，have got 是一个固定短语，用来表示“拥有”或“具有”，它的意思和用法基本等同于美式英语中的 have 或 Do you have...?。
+
+问句：Have you got dark hair?
+= Do you have dark hair?
+（你有一头黑发吗？）
+回答：No, I haven't.
+= No, I haven't got (dark hair).
+（不，我没有。）
+
+这里的 haven't 后面其实省略了​ got dark hair。虽然语法上它属于现在完成时，但在实际交际中，它表达的是现在的状态（你目前是否拥有黑发），而不是一个已经完成的动作。
+
 ### future tense
 
 过去将来时

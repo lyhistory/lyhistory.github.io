@@ -176,6 +176,9 @@ If following a specific methodology, be explicit about what it is and how it wor
 ‌适用场景‌：描述普遍性或常规操作，例如指导性文件或一般性建议
 ##### The first conditional: real possibilities
 
+表示将来可能发生的真实条件句（第一类条件句），从句要用一般现在时，主句用一般将来时。这就是我们常说的“主将从现”规则。
+If you run fast, you will fall down.
+
 It’s used to talk about real and possible situations in the future. The structure is If + [present simple], … will + [infinitive].
 
 For example, “If it rains, I will stay at home.”
